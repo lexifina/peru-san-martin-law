@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/san-martin/acts",
+ "path": "peru/san-martin/acts",
+ "acts": 293,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de San Martín",
+ "name": "San Martín",
+ "code": "PE-SAM",
+ "language": "es",
+ "coverage": "293 acts, 293 dated versions from 2009-05-03 to 2026-08-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-03",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de San Martín.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
